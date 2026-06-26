@@ -16,13 +16,6 @@ OmniSurv integrates whole-slide images (WSI), genomics (RNA, CNV, SNV), clinical
 - **Robust Training**: VICReg, EBR, and modality dropout prevent representation collapse
 - **Comprehensive Evaluation**: C-index, time-dependent AUC, calibration, and per-cancer metrics
 
-## Installation
-
-### From PyPI (coming soon)
-
-```bash
-pip install omnisurv
-```
 
 ### From Source
 
