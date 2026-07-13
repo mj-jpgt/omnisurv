@@ -8,7 +8,7 @@ OmniSurv is a PyTorch research package for learning patient representations and 
 
 ## What is included
 
-- A V2 multimodal transformer (`MetaInterSurvFoundation`) with semantic tokenization, cancer conditioning, cross-attention blocks, and learned attention pooling.
+- A multimodal transformer (`MetaInterSurvFoundation`) with semantic tokenization, cancer conditioning, cross-attention blocks, and learned attention pooling.
 - Encoders for WSI tiles and tabular clinical/RNA/CNV/SNV inputs that tolerate missing values and variable feature widths.
 - Training utilities for EMA/self-supervised pretraining and survival fine-tuning.
 - Evaluation utilities for concordance index, time-dependent AUC, Brier score, calibration, retrieval, and per-cancer analyses.
@@ -19,7 +19,7 @@ OmniSurv is a PyTorch research package for learning patient representations and 
 Python 3.9+ and PyTorch 2.0+ are required. Clone the repository and install it in editable mode:
 
 ```bash
-git clone https://github.com/mj-jpgt/omnisurv.git
+git clone https://github.com/mj-jpgt/omnisurv
 cd omnisurv
 pip install -e .
 ```
